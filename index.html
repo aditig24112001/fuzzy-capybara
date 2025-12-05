@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omkar's Adorable Surprise ❤️</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-inter bg-pattern text-gray-800">
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts-container">
+        <div class="floating-heart">💖</div>
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">✨</div>
+        <div class="floating-heart">💖</div>
+        <div class="floating-heart">❤️</div>
+        <div class="floating-heart">✨</div>
+    </div>
+
+    <!-- Main Container with 3D Perspective -->
+    <div class="main-container">
+        <!-- Navigation Bar -->
+        <nav class="nav-bar">
+            <button class="nav-btn" data-view="welcome">Home</button>
+            <button class="nav-btn" data-view="music">🎵 Music</button>
+            <button class="nav-btn" data-view="letter">💌 Letter</button>
+        </nav>
+
+        <!-- Views Container -->
+        <div class="views-container">
+            <!-- WELCOME VIEW -->
+            <div id="welcome-view" class="view active">
+                <div class="card-container">
+                    <div class="welcome-header">
+                        <h1 class="text-5xl font-bold text-pink-600 mb-2">Welcome Home, Omkar! 😻</h1>
+                        <p class="text-xl text-gray-600 mb-8">I know I've been grumpy... but you know what? I can't stay mad at you. 💕</p>
+                    </div>
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <h3 class="text-2xl font-bold mb-3">The 303 Vibe 💫</h3>
+                            <p class="text-gray-700">This is our special number. Every moment with you is special. This whole experience is just for you.</p>
+                        </div>
+                        <div class="info-card">
+                            <h3 class="text-2xl font-bold mb-3">Your Surprise Awaits 🎁</h3>
+                            <p class="text-gray-700">A letter in Urdu, a music collection of our favorites, an activity, and some questions you need to answer...</p>
+                        </div>
+                    </div>
+                    <div class="welcome-message">
+                        <p class="text-center text-lg text-pink-600 font-semibold">
+                            Explore the sections above. I'm waiting... 💖
+                        </p>
+                        <button id="start-qna-from-welcome" class="primary-btn mt-6">
+                            Let's Play the Q&A Game! 💕
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MUSIC VIEW -->
+            <div id="music-view" class="view">
+                <div class="card-container">
+                    <h2 class="section-title">🎵 The Magic Shuffle Button</h2>
+                    <p class="section-subtitle">Our favorite songs, shuffled randomly for you...</p>
+                    <div class="music-player">
+                        <audio id="audio-player" class="w-full"></audio>
+                        <div class="music-display">
+                            <div class="music-icon">🎶</div>
+                            <p id="current-song" class="text-center text-gray-600 mt-4">Ready to hear our song?</p>
+                        </div>
+                        <button id="magic-btn" class="magic-btn">
+                            ✨ The Magic Shuffle Button ✨
+                        </button>
+                        <div class="music-controls">
+                            <button id="play-btn" class="control-btn">▶️ Play</button>
+                            <button id="pause-btn" class="control-btn">⏸️ Pause</button>
+                            <button id="next-btn" class="control-btn">⏭️ Next</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LETTER VIEW -->
+            <div id="letter-view" class="view">
+                <div class="card-container">
+                    <h2 class="section-title">💌 A Letter For You</h2>
+                    <p class="section-subtitle">Click the envelope to open...</p>
+                    <div class="letter-container">
+                        <div id="envelope" class="envelope">
+                            <div class="envelope-front">
+                                <p class="envelope-text">💌</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="letter-content" class="hidden letter-content">
+                        <div class="letter-paper">
+                            <div class="letter-text" dir="ltr">
+                                <h3 class="text-2xl font-bold text-pink-700 mb-3 text-center">❤️ मेरे महबूब-ए-मन के नाम एक ख़त</h3>
+                                <p class="text-lg font-semibold text-purple-900 mb-2 text-left">मेरे जान-ए-जाँ, प्यारे ओमकार,</p>
+                                <p class="mb-3">आदाब-ए-इश्क़ और बे-इंतिहा मुहब्बत।</p>
+                                <p class="mb-3">आज मेरी <strong>रूह</strong> आपसे एक <strong>शिकायत</strong> कर रही है। यह <strong>हिज्र</strong> की रातें अब मेरी <strong>ताक़त</strong> नहीं रहीं। मेरी आँखें शब भर आपके <strong>तसव्वुर</strong> में रहती हैं और <strong>ख़्वाबों</strong> में भी आपकी एक <strong>दीद</strong> के लिए <strong>बेताब</strong> रहती हैं।</p>
+                                <p class="mb-3">मेरे दिल में आपकी <strong>मुहब्बत</strong> की जो <strong>शदीद</strong> आग जल रही है, उसे बस आपकी <strong>क़ुर्बत</strong> ही <strong>सकून</strong> दे सकती है। यह इंतज़ार अब <strong>इंतिज़ार</strong> नहीं रहा, बल्कि एक <strong>अज़ाब</strong> बन गया है। मेरा हर लम्हा आपकी <strong>आरज़ू</strong> और <strong>तड़प</strong> में गुज़र रहा है।</p>
+                                <p class="mb-3">बस एक ही <strong>तमन्ना</strong> है कि <strong>जल्द-अज़-जल्द</strong> हमारी <strong>दूरी</strong> ख़त्म हो और हमें <strong>विसाल</strong> की <strong>लज़्ज़त</strong> नसीब हो।</p>
+                                <p class="mb-3">जल्द आइए, कि आपकी <strong>अदिति</strong> आपके लिए जान देने को <strong>बेक़रार</strong> है।</p>
+                                <div class="mt-6 text-right">
+                                    <p class="font-bold">हमेशा आपके लिए जानिब-ए-इश्क़,</p>
+                                    <p class="text-xl font-extrabold mt-2">अदिति ❤️</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button id="close-letter-btn" class="secondary-btn mt-4">Close Letter</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Q&A GAME MODAL -->
+    <div id="qna-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="qna-container">
+                <div id="qna-question" class="qna-question">
+                    <!-- Question will be inserted here -->
+                </div>
+                <div class="qna-buttons">
+                    <button id="yes-btn" class="yes-btn">YES 💚</button>
+                    <button id="no-btn" class="no-btn">NO 💔</button>
+                </div>
+                <div id="reaction-container" class="hidden reaction-container">
+                    <img id="reaction-image" src="" alt="Reaction" class="reaction-image">
+                    <p id="reaction-text" class="reaction-text"></p>
+                </div>
+                <div id="qna-completion" class="hidden text-center">
+                    <h2 class="text-3xl font-bold text-pink-600 mb-4">🎉 You're Wonderful! 🎉</h2>
+                    <p class="text-xl text-gray-700 mb-6">I can't wait to see you on the 6th. I love you so much. 💕</p>
+                    <button id="close-modal-btn" class="primary-btn">Close & See You Soon! 😘</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
