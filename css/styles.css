@@ -702,15 +702,20 @@ body {
 
 .reaction-container {
     margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     text-align: center;
     animation: fadeIn 0.4s ease;
 }
 
 .reaction-image {
-    width: 150px;
-    height: 150px;
-    border-radius: 10px;
-    margin-bottom: 10px;
+    width: 260px;
+    max-width: 90%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 12px;
 }
 
 .reaction-text {
