@@ -36,8 +36,11 @@
             <div id="welcome-view" class="view active">
                 <div class="card-container">
                     <div class="welcome-header">
-                        <h1 class="text-5xl font-bold text-pink-600 mb-2">Welcome Home, Omkar! 😻</h1>
-                        <p class="text-xl text-gray-600 mb-8">I know I've been grumpy... but you know what? I can't stay mad at you. 💕</p>
+                        <h1 class="text-5xl font-bold text-pink-600 mb-2">Welcome Home, My Omkar 💗</h1>
+                        <p class="text-xl text-gray-600 mb-4">U know… I’ve been a lot patient and grumpy, little moody and too much angry… but the truth is it's time for you to come back.</p>
+                        <p class="text-xl text-gray-600 mb-4">I can never stay upset with you.</p>
+                        <p class="text-xl text-gray-600 mb-8">Not when you’re My Gondudi, My Bebudi, My Omudi, My Minudi. Jara Patkn ye na please!!! I can't wait to meet you.</p>
+                        <p class="text-xl text-pink-600 font-semibold">I do Jasti na?! ❤️</p>
                     </div>
                     <div class="info-cards">
                         <div class="info-card">
@@ -46,14 +49,14 @@
                         </div>
                         <div class="info-card">
                             <h3 class="text-2xl font-bold mb-3">Your Surprise Awaits 🎁</h3>
-                            <p class="text-gray-700">A letter in Urdu, a music collection of our favorites, an activity, and some questions you need to answer...</p>
+                            <p class="text-gray-700">A letter in Urdu, a music collection of our favorites and some questions you need to answer...</p>
                         </div>
                     </div>
                     <div class="welcome-message">
                         <p class="text-center text-lg text-pink-600 font-semibold">
                             Explore the sections above. I'm waiting... 💖
                         </p>
-                        <button id="start-qna-from-welcome" class="primary-btn mt-6">
+                        <button id="start-qna-from-welcome" class="primary-btn mt-6" onclick="startQnA()">
                             Let's Play the Q&A Game! 💕
                         </button>
                     </div>
@@ -126,12 +129,12 @@
                     <!-- Question will be inserted here -->
                 </div>
                 <div class="qna-buttons">
-                    <button id="yes-btn" class="yes-btn">YES 💚</button>
-                    <button id="no-btn" class="no-btn">NO 💔</button>
+                    <button id="yes-btn" class="yes-btn" onclick="handleYes()">YES 💚</button>
+                    <button id="no-btn" class="no-btn" onclick="handleNo()">NO 💔</button>
                 </div>
-                <div id="reaction-container" class="hidden reaction-container">
-                    <img id="reaction-image" src="" alt="Reaction" class="reaction-image">
-                    <p id="reaction-text" class="reaction-text"></p>
+                <!-- cat GIF container (shown after YES) -->
+                <div id="cat-gif" class="hidden text-center mt-4">
+                    <img id="cat-gif-img" src="" alt="Cute cat" style="max-width:220px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.12);" />
                 </div>
                 <div id="qna-completion" class="hidden text-center">
                     <h2 class="text-3xl font-bold text-pink-600 mb-4">🎉 You're Wonderful! 🎉</h2>
